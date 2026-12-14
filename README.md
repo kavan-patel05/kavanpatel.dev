@@ -1,14 +1,14 @@
 # Kavan Patel — Portfolio Website
 
-Personal portfolio website showcasing hands-on networking and cloud infrastructure labs, carrier telecom operations experience, and software automation background.
+Personal portfolio website showcasing cloud infrastructure projects, telecom field experience, and technical skills as I transition into Cloud Network and Infrastructure Engineering.
 
-🌐 **Live Site:** [kavan-patel05.github.io/kavanpatel.dev](https://kavan-patel05.github.io/kavanpatel.dev/)
+🌐 **Live Site:** [kavan-patel05.github.io](https://kavan-patel05.github.io)
 
 ---
 
 ## About
 
-Network operations and infrastructure specialist bridging 3+ years of carrier telecom operations at Rogers Communications and Bell Technical Solutions with a Computer Programming diploma and QA automation co-op experience. Currently pursuing Cisco CCNA (200-301) and building multi-phase AWS / Terraform networking labs.
+Cloud & network infrastructure specialist with 3+ years of field operations at Rogers Communications and Bell Technical Solutions. Hands-on experience in enterprise routing, VLAN design, OSPF, and Python-driven network automation. Currently pursuing Cisco CCNA certification and AWS Solutions Architect.
 
 ---
 
@@ -24,10 +24,10 @@ Network operations and infrastructure specialist bridging 3+ years of carrier te
 
 | Section | Description |
 |---|---|
-| Hero | Introduction, value proposition, CTAs, social links |
-| About | Background, stats, credentials, tools & platforms, skills |
-| Projects | Infrastructure lab projects (`Hybrid NetOps`, `The Cloud Network Platform`) |
-| Experience | Work history (Rogers Communications, Bell Technical Solutions, Giatec Scientific Inc.) |
+| Hero | Introduction, CTAs, resume download, social links |
+| About | Background, stats, certifications, tools & platforms |
+| Projects | Featured infrastructure lab projects |
+| Experience | Professional work history (Rogers, Bell, Algonquin Co-op) |
 | Contact | Contact form and direct links |
 
 ---
@@ -48,10 +48,11 @@ start index.html
 
 ## Key Features
 
-- Responsive layout with mobile slide-out menu and Escape-key support
+- Custom animated cursor with ring follow (desktop)
 - Animated hero with ambient orb background
 - Scroll-reveal animations via IntersectionObserver
 - Frosted glass navigation with scroll-lock sticky state
+- Responsive mobile layout with slide-out menu
 - AJAX contact form with live submit feedback
 - Dynamic copyright year
 
